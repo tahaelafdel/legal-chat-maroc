@@ -1,0 +1,20 @@
+# Sécurité (Ne jamais uploader tes clés !)
+.env
+
+# Environnement virtuel (Trop lourd, inutile sur GitHub)
+.venv/
+venv/
+
+# Base de données locale (Trop lourd, on la recrée avec le script)
+chroma_db_local/
+data/vector_db/
+
+# Fichiers compilés Python
+__pycache__/
+*.pyc
+
+# Dossiers cachés IDE/Chainlit
+.idea/
+.vscode/
+.chainlit/
+.files/
